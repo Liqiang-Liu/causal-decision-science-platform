@@ -1,0 +1,10 @@
+customer_segment,treatment_group,total_customers,visit_rate,conversion_rate,total_revenue,revenue_per_customer,revenue_per_purchaser
+High Value,Womens E-Mail,2683,0.1901,0.0168,5625.6,2.1,125.01
+High Value,Mens E-Mail,2705,0.2196,0.0181,5455.38,2.02,111.33
+High Value,No E-Mail,2690,0.1286,0.0067,2010.24,0.75,111.68
+Low Value,Womens E-Mail,7634,0.1316,0.008,8723.47,1.14,143.01
+Low Value,Mens E-Mail,7724,0.1534,0.0092,8150.18,1.06,114.79
+Low Value,No E-Mail,7612,0.0849,0.0042,3934.59,0.52,122.96
+Medium Value,Mens E-Mail,10878,0.1944,0.0135,16706.13,1.54,113.65
+Medium Value,Womens E-Mail,11070,0.1556,0.0075,8689.04,0.78,104.69
+Medium Value,No E-Mail,11004,0.1154,0.0065,7963.5,0.72,110.6

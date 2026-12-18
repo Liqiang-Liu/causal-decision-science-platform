@@ -1,0 +1,10 @@
+treatment_group,funnel_category,customers,share_of_treatment_group
+Mens E-Mail,No Visit,17413,0.8172
+Mens E-Mail,Visited Without Purchase,3627,0.1702
+Mens E-Mail,Purchased,267,0.0125
+No E-Mail,No Visit,19044,0.8938
+No E-Mail,Visited Without Purchase,2140,0.1004
+No E-Mail,Purchased,122,0.0057
+Womens E-Mail,No Visit,18149,0.8486
+Womens E-Mail,Visited Without Purchase,3049,0.1426
+Womens E-Mail,Purchased,189,0.0088
