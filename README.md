@@ -31,16 +31,12 @@ Under an illustrative scenario with a 40% contribution margin and a campaign cos
 
 ## Analytical Workflow
 
-```mermaid
-flowchart TD
-    A[Raw customer data] --> B[Python and SQL ETL]
-    B --> C[Automated data validation]
-    C --> D[Business analytics]
-    D --> E[Experiment integrity diagnostics]
-    E --> F[Causal effect estimation]
-    F --> G[Profitability analysis]
-    G --> H[Business recommendations]
-```
+| Stage | Workflow |
+|---|---|
+| 1. Data engineering | Raw customer data → Python and SQL ETL → Automated data validation |
+| 2. Business analytics | KPI reporting, conversion funnels, and customer segmentation |
+| 3. Experimentation | Experiment integrity diagnostics → Causal effect estimation |
+| 4. Decision analysis | Profitability analysis → Business recommendations |
 
 ## Implemented Capabilities
 
